@@ -138,4 +138,4 @@ classDiagram
  Match <|-- MatchPoule
  Match <|-- MatchElimination
  TableauFinal "1" *-- "*" MatchElimination
- MatchEli
+ MatchElimination "1" *-- "0..1" TirAuBut
