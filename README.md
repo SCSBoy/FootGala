@@ -2,10 +2,9 @@
 Application Java Swing pour organiser un tournoi : poules, tableau final,
 tirs au but, statistiques.
 ## Lancer le projet
-19 / 24
 Prérequis : Java 17 ou plus récent.
 1. Télécharger le JAR depuis la page Releases
-2. Lancer : java -jar tournoi-football.jar
+2. Lancer : java -jar FootGala.jar
 Depuis le code source : mvn package
 Lancer les tests : mvn test
 ## Captures d'écran
