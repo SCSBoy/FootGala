@@ -1,0 +1,16 @@
+# Construction
+target/
+*.class
+*.jar
+# Tournois enregistrés
+*.tournoi
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+# Système
+.DS_Store
+Thumbs.db
