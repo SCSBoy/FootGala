@@ -14,7 +14,7 @@ import tournoi.modele.Joueur;
 import tournoi.modele.Tournoi;
 
 class EquipeTest {
-
+    @Test
     void refuseDeuxEquipesDeMemeNomSansTenirCompteDesMajuscules() throws Exception {
         Tournoi t = new Tournoi(1, "Test");
         t.ajouterEquipe(new Equipe("Cap Nord FC"));
@@ -22,7 +22,7 @@ class EquipeTest {
         assertEquals(1, t.getEquipes().size());
     }
 
-
+    @Test
     void refuseUnNomVide() throws Exception {
         Tournoi t = new Tournoi(1, "Test");
         Equipe e = new Equipe("Phare United");
@@ -31,7 +31,7 @@ class EquipeTest {
         assertEquals("Phare United", e.getNom());
     }
 
-
+    @Test
     void uneEquipePeutGarderSonPropreNom() throws Exception {
         Tournoi t = new Tournoi(1, "Test");
         Equipe e = new Equipe("Phare United");
@@ -40,7 +40,7 @@ class EquipeTest {
         assertEquals("PHARE United", e.getNom());
     }
 
-
+    @Test
     void refuseUnNumeroDejaPrisOuHorsLimites() throws Exception {
         Equipe e = new Equipe("Phare United");
         e.ajouterJoueur(new Joueur("A", "Milieu", 10));
@@ -49,7 +49,7 @@ class EquipeTest {
         assertEquals(1, e.getJoueurs().size());
     }
 
-
+    @Test
     void compareLesPointsPuisLaDifferencePuisLesButs() {
         Equipe premiere = new Equipe("Première");
         Equipe seconde = new Equipe("Seconde");
