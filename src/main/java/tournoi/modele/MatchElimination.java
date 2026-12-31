@@ -29,8 +29,7 @@ poules. */
  public void setSeanceTirAuBut(int tirsA, int tirsB) throws
 TournoiException {
  if (!attendTirsAuBut()) {
- throw new PhaseInvalideException("Les tirs au but ne se
-saisissent qu'une fois, après un match nul.");
+ throw new PhaseInvalideException("Les tirs au but ne sesaisissent qu'une fois, après un match nul.");
  }
  if (tirsA < 0 || tirsB < 0) throw new ScoreNegatifException();
  if (tirsA == tirsB) throw new VainqueurManquantException(numero);
